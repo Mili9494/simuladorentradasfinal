@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Simulador de Entradas</title>
+
+  <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+  <!-- SweetAlert2 (librería para reemplazar alert/prompt) -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+  <header>
+    <h1>Simulador de Entradas</h1>
+  </header>
+
+  <main>
+    <section id="catalogo" class="container">
+      <h2>Catálogo</h2>
+      <div id="productosList" class="productos-grid">
+        <!-- Productos se generarán desde JS -->
+      </div>
+    </section>
+
+    <section id="carritoSection" class="container">
+      <h2>Carrito</h2>
+      <div id="carritoVista">
+        <!-- Vista del carrito se genera desde JS -->
+      </div>
+      <div id="accionesCarrito" class="acciones">
+        <button id="botonVaciar" class="btn">Vaciar carrito</button>
+        <button id="botonCheckout" class="btn primary">Finalizar compra</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Realizado por Milagros C. - Proyecto Final</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>

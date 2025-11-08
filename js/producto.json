@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "nombre": "Entrada General",
+    "descripcion": "Acceso general al sector general",
+    "precio": 500,
+    "stock": 100,
+    "imagen": ""
+  },
+  {
+    "id": 2,
+    "nombre": "Entrada VIP",
+    "descripcion": "Acceso VIP con beneficios",
+    "precio": 1200,
+    "stock": 50,
+    "imagen": ""
+  }
+]
